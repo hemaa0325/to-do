@@ -1,6 +1,6 @@
-Flasky
-======
+To-Dodo
+=======
 
-This repository is a personal copy of the Flasky project adapted for my own GitHub workspace and learning workflow.
+To-Dodo is my personal task and to-do app project.
 
-The project structure and example code are preserved, while the repository identity has been updated to reflect my own account and usage.
+This repository contains the app code and project structure for To-Dodo.
