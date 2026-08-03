@@ -1,6 +1,6 @@
-To-Dodo
+Toddles
 =======
 
-To-Dodo is my personal task and to-do app project.
+Toddles is my personal task and to-do app project.
 
-This repository contains the app code and project structure for To-Dodo.
+This repository contains the app code and project structure for Toddles.
